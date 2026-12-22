@@ -1727,3 +1727,24 @@ details:not([open]) > summary {margin-bottom:0}
 .capitulo .label{display:block;margin:5px 0 6px}
 .capitulo .label+h3{margin-top:0}
 @media(max-width:500px){.laboratorio,.nivelAvancado{padding:15px}}
+
+/* Índice de fontes e prática complementar */
+.entreExtra{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px}
+.entreExtra .bar{margin:9px 0}
+.entreExtra>*{min-width:0}
+.linhaExtra{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.linhaExtra h3{margin:4px 0 6px}
+.linhaExtra a{font-size:14px}
+.referencia00,.questao97{border-top:1px solid var(--edge);padding:18px 0 0;line-height:1.6}
+.referencia00{margin:16px 0;display:grid;gap:9px}
+.referencia00 details summary{font-size:14px;color:var(--green)}
+.referencia00 details[open] summary{margin-bottom:14px}
+.referencia00 .acerto00{background:var(--light);border-color:var(--green);color:var(--green)}
+.referencia00 .erro00{background:#fff0ed;color:#973927;border-color:#bf746a}
+#resultados00 select {width:auto}
+#resultados00{scroll-margin-top:80px}
+.questao97{gap:12px;scroll-margin:86px 0 18px}
+.questao97 .ghost{min-width:104px;justify-content:center}
+.questao97 p{font-size:16px}
+.atalhosExtras .ghost{font-size:14px}
+@media(max-width:740px){.entreExtra{grid-template-columns:1fr;gap:14px}.linhaExtra{align-items:flex-start}.referencia00 .actions{gap:6px}.referencia00 button.ghost{font-size:14px;padding:8px 10px}.referencia00{overflow-wrap:anywhere}.atalhosExtras .ghost{flex:1 1 100%;justify-content:flex-start}}
