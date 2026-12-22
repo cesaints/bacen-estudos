@@ -1748,3 +1748,68 @@ details:not([open]) > summary {margin-bottom:0}
 .questao97 p{font-size:16px}
 .atalhosExtras .ghost{font-size:14px}
 @media(max-width:740px){.entreExtra{grid-template-columns:1fr;gap:14px}.linhaExtra{align-items:flex-start}.referencia00 .actions{gap:6px}.referencia00 button.ghost{font-size:14px;padding:8px 10px}.referencia00{overflow-wrap:anywhere}.atalhosExtras .ghost{flex:1 1 100%;justify-content:flex-start}}
+
+/* Curso e mapas de raciocínio */
+.faixaCurso{margin-top:18px;padding:22px 24px;border-left:4px solid var(--green)}
+.faixaCurso .bar{margin-top:18px}
+.cursoIntro,.linhaCurso{display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left}
+.cursoIntro{flex-wrap:wrap}
+.cursoIntro small,.mapaCurso figcaption{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.04em}
+.cursoIntro h2{margin:6px 0}
+.miniCurso button{justify-content:flex-start}
+.linhaCurso{padding:17px 0;background:none;color:var(--ink);width:100%;border:0;border-top:1px solid var(--edge);border-radius:0}
+.linhaCurso:first-of-type{margin-top:12px}
+.linhaCurso:hover strong{color:var(--green);text-decoration:underline}
+.linhaCurso>span:first-child{flex:1;min-width:0}
+.linhaCurso small{display:block;font-weight:400;margin-top:6px;font-size:14px}
+.linhaCurso svg{color:var(--sub)}
+.marcaCurso{background:#eff3f5;color:#425963;font-size:13px;border-radius:7px;padding:6px 10px;font-weight:600}
+.marcaCurso.rever{color:#903e28;background:#fff2e9}
+.marcaCurso.dominio{background:var(--light);color:var(--green)}
+.marcaCurso.ativa{background:#eaf2fc;color:#2f5773}
+.unidadeCurso,.praticaCurso,.casoCurso,.distratores[open]{display:grid;min-width:0;gap:14px}
+.unidadeCurso{border-top:1px solid var(--edge);padding:20px 0 0}
+.unidadeCurso p,.distratores p,.criteriosCurso p{line-height:1.73}
+.unidadeCurso > h3{font-size:20px;line-height:1.35}
+.mapaCurso{margin:0;background:#f2f7f6;padding:16px;border-radius:12px}
+.mapaCurso ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:0;margin:11px 0 0;list-style:none}
+.mapaCurso li{margin:0;background:white;border:1px solid #d5e7df;border-radius:9px;padding:11px 10px;color:#163f37;font-size:14px;font-weight:600;line-height:1.35;position:relative;overflow-wrap:anywhere}
+.mapaCurso li span{display:block;font-size:12px;color:var(--green);padding-bottom:5px}
+.mapaCurso li:not(:last-child)::after{content:"";position:absolute;right:-15px;width:6px;height:6px;border:solid var(--green);border-width:2px 2px 0 0;top:46%;transform:rotate(45deg)}
+.casoCurso{border-left:3px solid #7db69f;padding:4px 0 4px 16px;gap:6px}
+.casoCurso b{color:var(--green)}
+.criteriosCurso p,.distratores p{font-size:15px;margin-top:10px}
+.praticaCurso{scroll-margin-top:82px;border:1px solid var(--edge);border-radius:12px;padding:18px}
+.praticaCurso>.actions,.unidadeCurso>.actions{flex-wrap:wrap}
+.praticaCurso .ghost{justify-content:center;padding:8px 13px}
+#matches>.card>.link{display:flex;text-align:left;margin:12px 0}
+#baseCurso{max-width:100%}
+@media(max-width:740px){
+ .cursoIntro .actions{width:100%}
+ .cursoIntro .actions>*{flex:1 1 auto;justify-content:center}
+ .linhaCurso{display:grid;grid-template-columns:1fr auto;gap:8px}
+ .linhaCurso .marcaCurso{grid-row:2;width:max-content;max-width:100%}
+ .linhaCurso svg{grid-column:2;grid-row:1/3}
+ .praticaCurso,.faixaCurso{padding:14px}
+}
+@media(max-width:620px){
+ .mapaCurso ol{grid-template-columns:minmax(0,1fr);gap:19px}
+ .mapaCurso li{display:flex;align-items:center;gap:10px}
+ .mapaCurso li span{padding:0}
+ .mapaCurso li:not(:last-child)::after{top:auto;right:50%;bottom:-12px;transform:rotate(135deg)}
+ .mapaCurso{padding:13px}
+}
+#indiceDaBase{scroll-margin-top:85px}
+.itemDaBase{padding-top:14px;border-top:1px solid var(--edge);min-width:0;overflow-wrap:anywhere}
+.itemDaBase h3,.itemDaBase details,.itemDaBase details p,.blocoPrograma p{margin:8px 0 12px}
+.itemDaBase .actions .link{white-space:normal;text-align:left}
+.itemDaBase details p,.blocoPrograma p{line-height:1.6}
+.labDoCurso{padding:18px;background:#f3f7fa;border-radius:14px;display:grid;gap:14px;min-width:0;line-height:1.55}
+.labDoCurso h3{margin:0}
+.labDoCurso .link{justify-self:start}
+.labDoCurso input{min-width:0;width:100%;font-variant-numeric:tabular-nums}
+.labDoCurso label{min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.resultadosLab{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}
+.resultadosLab div{min-width:0;flex:1 1 120px;background:white;padding:11px 12px;border-radius:9px;overflow-wrap:anywhere}
+.resultadosLab strong{display:block;font-size:19px;color:var(--green);font-variant-numeric:tabular-nums}
+@media(max-width:500px){.labDoCurso .two{grid-template-columns:minmax(0,1fr)}.labDoCurso{padding:12px}}
