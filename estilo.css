@@ -1813,3 +1813,57 @@ details:not([open]) > summary {margin-bottom:0}
 .resultadosLab div{min-width:0;flex:1 1 120px;background:white;padding:11px 12px;border-radius:9px;overflow-wrap:anywhere}
 .resultadosLab strong{display:block;font-size:19px;color:var(--green);font-variant-numeric:tabular-nums}
 @media(max-width:500px){.labDoCurso .two{grid-template-columns:minmax(0,1fr)}.labDoCurso{padding:12px}}
+
+/* Estudo de uma questão do acervo */
+.guiaH,.paginaH,.filtrosH,.linhaH {
+ display:grid;
+ gap:18px;
+ align-items:start;
+ min-width:0;
+}
+.guiaH,.paginaH {grid-template-columns:minmax(0,2.3fr) minmax(256px,1fr)}
+.guiaH {align-items:center}
+.guiaH .sub {margin:6px 0 15px}
+.progressoH {border-left:1px solid var(--edge);padding-left:24px}
+.progressoH p {margin:6px 0;font-size:14px;color:var(--sub)}
+.filtrosH{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.filtrosH select,.filtrosH label,.paginaH>div,.linhaH>div,.provaH{min-width:0;max-width:100%}
+.gradeHistoria {padding-block:0}
+.linhaH {grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:18px 0}
+.linhaH+.linhaH,.baseH,.outraH {border-top:1px solid var(--edge)}
+.linhaH h3{font-size:17px;margin:4px 0 2px;line-height:1.35}
+.linhaH div.actions {margin:0}
+.linhaH .sub,.seloH {font-size:13px}
+.seloH{padding:4px 9px;border-radius:6px;background:var(--bg);color:var(--sub);font-weight:700}
+.seloH.erro {color:#9a4215;background:#fff1df}
+.seloH.certa,.aplicacaoH{background:var(--light);color:var(--green)}
+.aulaH{overflow-wrap:anywhere}
+.leituraH h1{font-size:clamp(23px,2.25vw,32px);line-height:1.18;letter-spacing:-.025em;margin:0}
+.leituraH h2 {font-size:17px;color:var(--sub)}
+.teoriaH {display:grid;gap:20px;margin:5px 0}
+.teoriaH p,.provaH p:not(.sub){font-size:16px;line-height:1.72;margin:6px 0 0}
+.teoriaH small,.outraH small,.lateralH small,.guiaH small{color:var(--green);font-weight:700;letter-spacing:.018em}
+.casoH,.aplicacaoH{padding:17px 18px;border-radius:10px}
+.casoH{background:var(--bg);border-left:3px solid var(--green)}
+.casoH p,.aplicacaoH p{color:var(--ink)}
+.baseH{padding-top:16px}
+.baseH>summary {color:var(--green);font-weight:700}
+.baseH[open]>summary {margin-bottom:14px}
+.outraH {display:grid;gap:4px;text-align:left;background:transparent;border:0;border-top:1px solid var(--edge);padding:12px 0 0;font-weight:700;font-size:14px;line-height:1.45}
+.outraH:hover{color:var(--green);text-decoration:underline}
+#resultadosHistoria{scroll-margin-top:75px}
+@media(max-width:1050px){
+.filtrosH {grid-template-columns:repeat(2,minmax(0,1fr))}
+.linhaH{grid-template-columns:100%;gap:10px}
+}
+@media(max-width:840px){
+.paginaH,.guiaH{grid-template-columns:100%}
+.progressoH{padding:12px 0 0;border:0;border-top:1px solid var(--edge)}
+.lateralH .card:first-child:not(:has(details)){display:none}
+}
+@media(max-width:540px){
+.linhaH .actions{justify-content:space-between}
+.filtrosH{gap:10px}
+.casoH,.aplicacaoH{padding:12px 14px}
+.teoriaH p,.provaH p:not(.sub){font-size:15.5px}
+}
