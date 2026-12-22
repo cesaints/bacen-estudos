@@ -1859,11 +1859,33 @@ details:not([open]) > summary {margin-bottom:0}
 @media(max-width:840px){
 .paginaH,.guiaH{grid-template-columns:100%}
 .progressoH{padding:12px 0 0;border:0;border-top:1px solid var(--edge)}
-.lateralH .card:first-child:not(:has(details)){display:none}
+.aulaH:not(.leituraAntiga) .lateralH .card:first-child:not(:has(details)){display:none}
 }
 @media(max-width:540px){
 .linhaH .actions{justify-content:space-between}
 .filtrosH{gap:10px}
 .casoH,.aplicacaoH{padding:12px 14px}
 .teoriaH p,.provaH p:not(.sub){font-size:15.5px}
+}
+
+/* Leituras de apoio de 1997 e 2000 */
+.mudancasAntigas {line-height:1.65;font-size:14px;overflow-wrap:anywhere}
+.mudancasAntigas li {padding-block:4px}
+.mudancasAntigas ul {padding-left:20px}
+.chamadaAntiga {border-left:3px solid var(--green);padding:13px 18px;background:var(--light);border-radius:0 12px 12px 0;line-height:1.7}
+.caixaFonte {border:1px solid var(--edge);border-radius:16px;padding:18px}
+.caixaFonte iframe {width:100%;height:clamp(400px,68vh,820px);display:block;background:white;border:1px solid var(--edge);border-radius:10px}
+.caixaFonte small {color:var(--sub);line-height:1.6}
+#fonteIntegrada:empty {display:none}
+#resultadoLeitura00 .acerto00 {border-color:var(--green);color:var(--green);background:var(--light)}
+#resultadoLeitura00 .erro00 {border-color:#bf746a;color:#973927;background:#fff0ed}
+.leituraAntiga,.roteiro97 {overflow-wrap:anywhere}
+.referencia00 .linhaExtra>div:first-child {flex:1 1 290px;min-width:0}
+.roteiro97>summary {color:var(--green)}
+@media(max-width:740px){
+ .caixaFonte {padding:13px}
+ .leituraAntiga .card {padding:16px}
+ .leituraAntiga .foot {gap:10px;flex-wrap:wrap}
+ .referencia00 .linhaExtra .actions{width:100%}
+ .referencia00 .linhaExtra .btn{justify-content:center;flex:1 1 100%}
 }
