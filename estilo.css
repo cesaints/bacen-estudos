@@ -1719,3 +1719,11 @@ details:not([open]) > summary {margin-bottom:0}
   .hero h2{max-width:73%}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+.serie27{border-top:3px solid var(--green)}
+.laboratorio,.nivelAvancado{padding:17px 19px;border-radius:12px;background:#f3f7fb;border:1px solid #dfe8ef}
+.laboratorio h3,.nivelAvancado h3{color:#1c465d;margin:0 0 7px}
+.laboratorio details{margin-top:14px}
+.capitulo .label{display:block;margin:5px 0 6px}
+.capitulo .label+h3{margin-top:0}
+@media(max-width:500px){.laboratorio,.nivelAvancado{padding:15px}}
