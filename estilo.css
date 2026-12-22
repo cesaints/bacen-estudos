@@ -1510,3 +1510,53 @@ button.select:focus-visible {
 .pdfTools p {
   overflow-wrap: anywhere;
 }
+.pdf.impresso{display:block;background:white;border:1px solid var(--edge);width:100%;height:auto;min-width:0;max-width:100%;overflow:hidden;border-radius:12px}
+.impresso .tools{background:#f1f7f5;padding:5px 10px}
+.impresso .link{padding:6px 0}
+.impresso output{min-width:36px;text-align:center;font-size:13px}
+.impresso .papel{padding:10px;overflow:auto;max-height:70vh}
+.impresso .apoioOriginal{background:white}
+.impresso .recorte{overflow:auto}
+.impresso .facsimile{display:block;height:auto;width:var(--leitura,100%);max-width:none}
+.impresso .grafia{padding:10px;color:#6c5730;line-height:1.5}
+.impresso .grafia:not([hidden]){display:block}
+.impresso .legivel{display:none;padding:8px 10px;font-size:var(--leitura,100%);line-height:1.7;overflow-wrap:anywhere}
+.impresso.transcrito .legivel,.semImagem .legivel{display:block}
+.impresso.transcrito .facsimile,.semImagem .facsimile{display:none}
+.impresso .apoioOriginal summary{background:#f1f8f6}
+.amostra{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.45;color:#2e4741;font-size:14px;overflow-wrap:anywhere;margin:6px 0}
+.linhaArquivo>span:first-child{min-width:0;overflow-wrap:anywhere}
+@media(max-width:550px){.impresso .papel{padding:4px}.impresso .tools{padding:6px}.impresso .link{font-size:13px}}
+
+/* Leituras e acompanhamento */
+.capitulo,.orientacao,.fontesAula {
+  padding-top:18px;
+  border-top:1px solid var(--edge)
+}
+.fontesAula a,.conta a,.linhaGuia summary,.quebra,dialog.leitura,.trechoCurto,.prioridade h3,.linhaTema h3 {overflow-wrap:anywhere}
+.fontesAula a,.leitura a,.conta a {color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.fontesAula .actions {margin-top:7px;gap:10px 20px}
+dialog.leitura {max-height:90dvh;width:min(760px,95%);padding-top:0}
+.barraLeitura {position:sticky;top:0;background:#fff;z-index:1;border-bottom:1px solid var(--edge);padding:14px 0;margin-bottom:20px}
+.barraLeitura .heading{margin:0}
+.linhaGuia small {display:block;margin-top:4px;font-weight:400}
+.filtrosGuia {display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.filtrosGuia :is(input,select),.conta input {width:100%;min-width:0}
+.filtrosGuia label,.linhaTema .grow,.prioridade .between>div,.leitura .gap{min-width:0}
+.linhaTema,.porItem .between{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid var(--edge);padding:15px 0}
+.linhaTema .grow{flex:1 1 260px}
+.linhaTema .bar {margin:9px 0;max-width:440px}
+.prioridade {border-left:4px solid var(--green)}
+.prioridade .between{flex-wrap:wrap;gap:14px}
+.conta{margin-bottom:18px}
+.orientacao{padding:16px;border-radius:14px;background:#f1f8f5;border:1px solid #dcefe6}
+.orientacao b {overflow-wrap:anywhere}
+@media(max-width:760px){
+ .filtrosGuia{grid-template-columns:minmax(0,1fr)}
+ dialog.leitura{padding:0 15px 18px}
+ .conta .actions,.linhaTema .actions{flex-wrap:wrap}
+ .conta button,.orientacao button,.linhaTema button{white-space:normal}
+}
+.blocoPrograma{margin:14px 0;padding:14px;border-radius:12px;background:var(--bg)}
+.blocoPrograma button{white-space:normal;text-align:left}
+.mapa .sub{margin:12px 0}
